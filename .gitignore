@@ -1,0 +1,23 @@
+# Environment variables - never commit these
+.env
+
+# Python virtual environment
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules
+node_modules/
+
+# Vite build output
+dist/
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
